@@ -1,0 +1,31 @@
+text,sentiment
+"Absolutely loved this product, it works perfectly.",positive
+"The staff were kind and helpful throughout.",positive
+"Excellent quality and fast delivery.",positive
+"A wonderful experience from start to finish.",positive
+"Great value for the price, would buy again.",positive
+"The food was delicious and fresh.",positive
+"Very happy with my purchase.",positive
+"Everything exceeded my expectations.",positive
+"The app is easy to use and looks great.",positive
+"Fantastic service, my issue was solved quickly.",positive
+"The item broke after one day and I am disappointed.",negative
+"Terrible service and nobody helped me.",negative
+"The food was cold and tasteless.",negative
+"This was a waste of money.",negative
+"Delivery was late and the package was damaged.",negative
+"The app keeps crashing and losing my work.",negative
+"Very poor quality, I would not recommend it.",negative
+"I regret buying this product.",negative
+"The room was dirty and noisy.",negative
+"Support ignored my messages for days.",negative
+"The package arrived on Tuesday.",neutral
+"This model is available in three colors.",neutral
+"I used the service for the first time today.",neutral
+"The product has a screen and two buttons.",neutral
+"My appointment is scheduled for next week.",neutral
+"The order contains four items.",neutral
+"The store opens at nine in the morning.",neutral
+"I received the email confirmation yesterday.",neutral
+"This phone was released in the spring.",neutral
+"The report includes information about the update.",neutral
