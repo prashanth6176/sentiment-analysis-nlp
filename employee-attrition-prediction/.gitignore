@@ -1,5 +1,0 @@
-.venv/
-__pycache__/
-*.py[cod]
-*.joblib
-demo_predictions.csv

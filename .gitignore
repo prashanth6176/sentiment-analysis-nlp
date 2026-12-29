@@ -4,3 +4,4 @@ __pycache__/
 *.py[cod]
 sentiment_model.joblib
 .ipynb_checkpoints/
+/employee-attrition-prediction/
